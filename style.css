@@ -250,3 +250,6 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; }
 .versions-list .changes li { padding: .25rem 0; border-bottom: none; }
 .draft-header .byline { font-family: var(--sans); font-size: .9rem; letter-spacing: .04em; color: var(--muted); margin: .4rem 0 0; }
 .site-footer .license { font-size: .8rem; }
+.map-intro { color: var(--muted); }
+.map-list { padding-left: 1.4rem; margin: .6rem 0 0; }
+.map-list li { margin: .35rem 0; }
