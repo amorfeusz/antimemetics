@@ -253,3 +253,4 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; }
 .map-intro { color: var(--muted); }
 .map-list { padding-left: 1.4rem; margin: .6rem 0 0; }
 .map-list li { margin: .35rem 0; }
+.map-list .cue { color: var(--muted); font-style: italic; }
