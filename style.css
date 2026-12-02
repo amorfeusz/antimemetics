@@ -302,18 +302,21 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; }
 .landing-header { position: relative; }
 .prot { display: none; }
 @media (min-width: 1240px) {
-  .prot { display: block; position: absolute; top: 3.2rem; width: 10.5rem; }
-  .landing-header { padding-left: calc(max(1rem, 50% - 40rem + 1rem) + 10.5rem + 4.5rem); padding-right: calc(max(1rem, 50% - 40rem + 1rem) + 10.5rem + 4.5rem); }
-  .prot.left { left: max(1rem, calc(50% - 40rem + 1rem)); }
-  .prot.right { right: max(1rem, calc(50% - 40rem + 1rem)); }
-  .prot .pframe { display: flex; align-items: center; justify-content: center; position: absolute; inset: 0 0 auto 0; height: 13.1rem; opacity: 0; visibility: hidden; transition: opacity .9s ease, visibility 0s linear .9s; }
-  .prot .pframe.on { position: relative; opacity: 1; visibility: visible; transition: opacity .9s ease; }
+  .landing-header { --slot: 10.5rem; --gap: 3.5rem; --edge: max(1rem, calc(50% - 44rem)); padding-left: calc(var(--edge) + var(--slot) + var(--gap)); padding-right: calc(var(--edge) + var(--slot) + var(--gap)); }
+  .landing-header h1 { font-size: 3.1rem; }
+  .prot { display: block; position: absolute; top: 3rem; width: var(--slot); }
+  .prot.left { left: var(--edge); }
+  .prot.right { right: var(--edge); }
+  .prot .pframe { display: flex; align-items: center; justify-content: center; position: absolute; inset: 0 0 auto 0; height: calc(var(--slot) * 1.25); opacity: 0; visibility: hidden; transition: opacity 1.2s ease, visibility 0s linear 1.2s; }
+  .prot .pframe.on { position: relative; opacity: 1; visibility: visible; transition: opacity 1.2s ease; }
   .prot .pframe img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 4px; box-shadow: 0 6px 18px rgba(0,0,0,.12); transform: rotate(-1.2deg); transition: transform .3s ease; }
   .prot.right .pframe img { transform: rotate(1.2deg); }
   .prot .pframe:hover img { transform: rotate(0) scale(1.03); }
   .prot span { display: block; margin-top: .55rem; font-family: var(--sans); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-align: center; }
   .prot span a { color: inherit; }
 }
+@media (min-width: 1440px) { .landing-header { --slot: 12.5rem; } }
+@media (min-width: 1700px) { .landing-header { --slot: 14rem; --edge: max(1rem, calc(50% - 48rem)); } .landing-header h1 { font-size: 3.4rem; } }
 
 /* ---------- top navigation ---------- */
 .topnav { max-width: 72rem; margin: 0 auto; padding: .9rem 1rem .2rem; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; align-items: baseline; justify-content: space-between; font-family: var(--sans); font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; }
