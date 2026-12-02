@@ -324,3 +324,20 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; }
 .topnav ~ .draft-header .home { display: none; }
 .topnav ~ .draft-header { padding-top: 1rem; }
 @media (max-width: 480px) { .topnav { justify-content: center; } .topnav .brand { width: 100%; text-align: center; } }
+
+/* ---------- Interviews ---------- */
+.interviews { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+.iv-list { list-style: none; padding: 0; margin: 0 0 2.5rem; font-size: .95rem; }
+.iv-list li { padding: .4rem 0; border-bottom: 1px solid var(--rule); }
+.iv-date { font-family: var(--sans); font-size: .8rem; color: var(--muted); }
+.interview h2 { font-size: 1.5rem; margin: .3rem 0 .6rem; }
+.iv-summary { font-style: italic; }
+.iv-note { font-family: var(--sans); font-size: .82rem; color: var(--muted); line-height: 1.55; border-left: 3px solid var(--rule); padding-left: .9rem; }
+.qa { margin-top: 2rem; }
+.qa .who { display: block; font-family: var(--sans); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: .3rem; font-style: normal; font-weight: 400; }
+.qa .iv-q { font-weight: 600; margin: 2.2rem 0 .8rem; }
+.qa .iv-a { margin-left: 0; padding-left: 1.1rem; border-left: 2px solid var(--accent); }
+.qa .iv-a p, .qa .iv-a li { line-height: 1.65; }
+.iv-cite { margin-top: 2.5rem; padding: 1rem 1.1rem; background: var(--prov-bg); border-radius: 6px; font-size: .9rem; }
+.iv-cite p { margin: .3rem 0; }
+@media (max-width: 480px) { .topnav .links { gap: .8rem; } }

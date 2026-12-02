@@ -17,6 +17,7 @@ License: CC BY-NC-ND 4.0, with an additional permission for indexing, text and d
 ## Optional
 
 - [Listen](https://antimemetics.org/listen.html): audio of the current draft, synthesized voice, 3 h 49 min
+- [Interviews](https://antimemetics.org/interviews.html): conversations about the Skeleton, starting with one with Claude, the AI that helped draft it
 - [Gallery](https://antimemetics.org/gallery.html): posters, plates, and figures illustrating the ideas, each marked with how it was made
 - [Versions](https://antimemetics.org/versions.html): what changed between drafts, and earlier versions
 - [Source on GitHub](https://github.com/amorfeusz/antimemetics): history of every published file
