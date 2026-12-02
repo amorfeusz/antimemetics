@@ -341,3 +341,19 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; }
 .iv-cite { margin-top: 2.5rem; padding: 1rem 1.1rem; background: var(--prov-bg); border-radius: 6px; font-size: .9rem; }
 .iv-cite p { margin: .3rem 0; }
 @media (max-width: 480px) { .topnav .links { gap: .8rem; } }
+
+/* ---------- Glossary, cite box, respond ---------- */
+.glossary { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+.gl-list { margin: 0; }
+.gl-item { padding: .9rem 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 1rem; }
+.gl-item dt { font-weight: 700; margin-bottom: .25rem; }
+.gl-item dd { margin: 0; line-height: 1.6; }
+.gl-item:target { background: var(--prov-bg); }
+.gl-link { font-family: var(--sans); font-size: .78rem; white-space: nowrap; }
+.gl-note { font-family: var(--sans); font-size: .82rem; color: var(--muted); margin-top: 1.5rem; }
+.cite-box { max-width: 42rem; margin: 3rem auto 1rem; padding: 1.1rem 1.2rem; background: var(--prov-bg); border-radius: 6px; font-size: .92rem; }
+.cite-box h2 { font-family: var(--sans); font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 .6rem; }
+.cite-box pre { font-size: .75rem; white-space: pre-wrap; overflow-wrap: anywhere; background: transparent; margin: .6rem 0; }
+.cite-note { font-family: var(--sans); font-size: .8rem; color: var(--muted); margin: .4rem 0 0; }
+.respond { margin-top: 2rem; padding: .9rem 1.1rem; border-left: 3px solid var(--accent); font-size: .95rem; }
+@media (min-width: 700px) { .cta { margin-left: -3rem; margin-right: -3rem; } }
