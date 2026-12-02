@@ -254,3 +254,8 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; }
 .map-list { padding-left: 1.4rem; margin: .6rem 0 0; }
 .map-list li { margin: .35rem 0; }
 .map-list .cue { color: var(--muted); font-style: italic; }
+
+/* figures */
+.prose figure.fig { margin: 1.75rem 0; }
+.prose figure.fig img { display: block; width: 100%; max-width: 640px; height: auto; margin: 0 auto; border-radius: 4px; }
+.prose figure.fig figcaption { font-size: 0.9em; color: var(--muted, #666); margin-top: 0.6rem; text-align: center; }

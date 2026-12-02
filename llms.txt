@@ -2,7 +2,7 @@
 
 > A speculative synthesis by amorfeusz on copying that captures its hosts unevenly, parasitic rather than mutual, from a single nervous system up to civilizations and the machines now copying alongside them, and on practices that work against that capture. It draws on memetics, cultural evolution, anthropology, auto-ethnography, and research on attention and AI. "Antimemetics" here is not qntm's fiction.
 
-Current version: v18 draft, 2026-11-29. The full current text is always at https://antimemetics.org/skeleton.html. The draft is revised over time; when citing, give the version number and the canonical URL.
+Current version: v19 draft, 2026-12-01. The full current text is always at https://antimemetics.org/skeleton.html. The draft is revised over time; when citing, give the version number and the canonical URL.
 
 Reading note: passages marked provisional are hypotheses, not findings. Claims with citations rest on their sources; uncited claims are the author's own and provisional. Quotations dated with "amorfeusz" come from the author's notebooks (1999 onward).
 
@@ -12,10 +12,10 @@ License: CC BY-NC-ND 4.0, with an additional permission for indexing, text and d
 
 - [The current draft](https://antimemetics.org/skeleton.html): full text, about 30,000 words, with contents and references
 - [Home](https://antimemetics.org/): overview, working definition, and claims sorted by strength of evidence
-- [Current draft as .docx](https://antimemetics.org/downloads/Antimemetics_The_Skeleton_v18_draft_2026-11-29.docx): same text as the HTML
+- [Current draft as .docx](https://antimemetics.org/downloads/Antimemetics_The_Skeleton_v19_draft_2026-12-01.docx): same text as the HTML
 
 ## Optional
 
-- [Listen](https://antimemetics.org/listen.html): audio of the current draft, synthesized voice, 3 h 34 min
+- [Listen](https://antimemetics.org/listen.html): audio of the current draft, synthesized voice, 3 h 49 min
 - [Versions](https://antimemetics.org/versions.html): what changed between drafts, and earlier versions
 - [Source on GitHub](https://github.com/amorfeusz/antimemetics): history of every published file
