@@ -360,3 +360,14 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; }
 .cite-note { font-family: var(--sans); font-size: .8rem; color: var(--muted); margin: .4rem 0 0; }
 .respond { margin-top: 2rem; padding: .9rem 1.1rem; border-left: 3px solid var(--accent); font-size: .95rem; }
 @media (min-width: 700px) { .cta { margin-left: -3rem; margin-right: -3rem; } }
+
+/* home: one rotating spoof ad on narrow screens */
+.prot-m { display: none; }
+@media (max-width: 1239px) {
+  .prot-m { display: block; position: relative; width: min(72vw, 19rem); margin: .5rem auto 2.8rem; }
+  .prot-m .pframe { display: flex; align-items: center; justify-content: center; position: absolute; inset: 0 0 auto 0; aspect-ratio: 4 / 5; opacity: 0; visibility: hidden; transition: opacity 1.2s ease, visibility 0s linear 1.2s; }
+  .prot-m .pframe.on { position: relative; opacity: 1; visibility: visible; transition: opacity 1.2s ease; }
+  .prot-m .pframe img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 4px; box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+  .prot-m span { display: block; margin-top: .6rem; font-family: var(--sans); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-align: center; }
+  .prot-m span a { color: inherit; }
+}
