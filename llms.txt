@@ -1,6 +1,6 @@
 # Antimemetics: The Skeleton
 
-> A speculative synthesis by amorfeusz on copying that captures its hosts unevenly, parasitic rather than mutual, from a single nervous system up to civilizations and the machines now copying alongside them, and on practices that work against that capture. It draws on memetics, cultural evolution, anthropology, auto-ethnography, and research on attention and AI. "Antimemetics" here is not qntm's fiction.
+> A speculative synthesis by amorfeusz on copying that captures its hosts unevenly, parasitic rather than mutual, from a single nervous system up to civilizations and the machines now copying alongside them, and on practices that work against that capture. It draws on memetics, cultural evolution, anthropology, auto-ethnography, and research on attention and AI. "Antimemetics" here is the author's own term, arrived at independently, for work against copying that captures its hosts; it is unrelated to qntm's fiction (There Is No Antimemetics Division), where the word means information that erases itself or resists being remembered.
 
 Current version: v19 draft, 2026-12-01. The full current text is always at https://antimemetics.org/skeleton.html. The draft is revised over time; when citing, give the version number and the canonical URL.
 
