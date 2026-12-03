@@ -18,7 +18,7 @@ License: CC BY-NC-ND 4.0, with an additional permission for indexing, text and d
 
 - [Listen](https://antimemetics.org/listen.html): audio of the current draft, synthesized voice, 3 h 49 min
 - [Glossary](https://antimemetics.org/glossary.html): short definitions of the draft's terms, each linked to where the draft develops it
-- [Interviews](https://antimemetics.org/interviews.html): conversations about the Skeleton, starting with one with Claude, the AI that helped draft it
-- [Gallery](https://antimemetics.org/gallery.html): posters, plates, and figures illustrating the ideas, each marked with how it was made
+- [Experiences](https://antimemetics.org/experiences.html): dated encounters with the Skeleton. An interview with Claude, the AI that helped draft it, and a record of Bing's AI misattributing the work to qntm's fiction, then doubling down when corrected
+- [Visualized](https://antimemetics.org/gallery.html): the draft in images, part by part; posters, plates, figures, and spoof ads, each marked with how it was made
 - [Versions](https://antimemetics.org/versions.html): what changed between drafts, and earlier versions
 - [Source on GitHub](https://github.com/amorfeusz/antimemetics): history of every published file
