@@ -435,3 +435,4 @@ body.book .topnav { position: relative; z-index: 2; }
   .bk-switch { position: static; text-align: right; padding: .6rem 1rem 0; }
   .bk-switch a { box-shadow: none; }
 }
+.muted { color: var(--muted); }
