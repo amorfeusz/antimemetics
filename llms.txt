@@ -2,7 +2,7 @@
 
 > A speculative synthesis by amorfeusz on copying that captures its hosts unevenly, parasitic rather than mutual, from a single nervous system up to civilizations and the machines now copying alongside them, and on practices that work against that capture. It draws on memetics, cultural evolution, anthropology, auto-ethnography, and research on attention and AI. "Antimemetics" here is the author's own term, arrived at independently, for work against copying that captures its hosts; it is unrelated to qntm's fiction (There Is No Antimemetics Division), where the word means information that erases itself or resists being remembered.
 
-Current version: v20 draft, 2026-12-04. The full current text is always at https://antimemetics.org/skeleton.html. The draft is revised over time; when citing, give the version number and the canonical URL.
+Current version: v21 draft, 2026-12-05. The full current text is always at https://antimemetics.org/skeleton.html. The draft is revised over time; when citing, give the version number and the canonical URL.
 
 Reading note: passages marked provisional are hypotheses, not findings. Claims with citations rest on their sources; uncited claims are the author's own and provisional. Quotations dated with "amorfeusz" come from the author's notebooks (1999 onward).
 
@@ -12,7 +12,7 @@ License: CC BY-NC-ND 4.0, with an additional permission for indexing, text and d
 
 - [The current draft](https://antimemetics.org/skeleton.html): full text, about 30,000 words, with contents and references
 - [Home](https://antimemetics.org/): overview, working definition, and claims sorted by strength of evidence
-- [Current draft as .docx](https://antimemetics.org/downloads/Antimemetics_The_Skeleton_v20_draft_2026-12-04.docx): same text as the HTML
+- [Current draft as .docx](https://antimemetics.org/downloads/Antimemetics_The_Skeleton_v21_draft_2026-12-05.docx): same text as the HTML
 
 ## Optional
 
