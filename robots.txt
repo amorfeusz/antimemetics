@@ -3,4 +3,25 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Disallow: /wdw/
 Allow: /
 
+# AI-training crawlers: current draft open; archived versions and superseded downloads kept out.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: ImagesiftBot
+User-agent: PerplexityBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /wdw/
+Disallow: /versions/
+Disallow: /downloads/
+Allow: /downloads/Antimemetics_The_Skeleton_v21_draft_2026-12-05.docx
+Allow: /downloads/Antimemetics_The_Skeleton_v21_draft_2026-12-05.pdf
+Allow: /
+
 Sitemap: https://antimemetics.org/sitemap.xml
