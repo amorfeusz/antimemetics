@@ -1,6 +1,6 @@
 # Antimemetics: The Skeleton
 
-*A speculative synthesis on copying, substrate, and AI.*
+*On copying that captures its hosts, in minds and in machines, and on working against it. A speculative synthesis, revised over time.*
 
 Published at **[antimemetics.org](https://antimemetics.org)**.
 
