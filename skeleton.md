@@ -1,10 +1,10 @@
-<!-- Text of the v18 draft of 2026-11-29, generated from the published .docx. Web version: https://antimemetics.org/skeleton.html . This file's GitHub history shows each version's text and what changed. -->
+<!-- Text of the v19 draft of 2026-12-01, generated from the published .docx. Web version: https://antimemetics.org/skeleton.html . This file's GitHub history shows each version's text and what changed. -->
 
 **Antimemetics: The Skeleton**
 
 by amorfeusz
 
-*A speculative synthesis — v18 draft — 2026-11-29*
+*A speculative synthesis — v19 draft — 2026-12-01*
 
 The current version is always at antimemetics.org/skeleton.html
 
@@ -62,7 +62,7 @@ Three terms carry weight throughout this document that warrant definition before
 
 A meme is a unit of cultural transmission — an idea, behavior, or practice that replicates from mind to mind, spreading through imitation, language, and exposure (Dawkins, 1976). A memeplex is a cluster of associated memes that propagate together as a unit, reinforcing each other and resisting modification because they function as a system rather than as isolated ideas. Religious doctrines, political ideologies, brand identities, personal narratives, and the sense of self are all memeplexes — coherent packages of mutually reinforcing ideas that spread and persist as wholes. Blackmore (1999) argued that the self is the ultimate memeplex: the running narrative of who we are, assembled from prior exposures, cultural transmission, and repeated internal articulation. The framework accepts and extends this argument.
 
-Two further terms extend this pair to machines. Blackmore (2008, 2010) proposed a third replicator: information copied, varied and selected by machines rather than by people. She first called it the teme and later renamed it the treme (Blackmore, 2014). By the same logic, a tremeplex is a cluster of tremes that propagate together. The word is my derivation from the base: I first wrote of a “temeplex” in 2020 (amorfeusz, 2020) and of “tremeplexes” in 2022 (amorfeusz, 2022-03-17), and I asked myself in between what they were without answering in full. This document uses the word in two senses, and the difference matters. In the strict sense, a tremeplex is a complex that machines copy, vary and select without people doing that work; a population of AI agents copying what they see from one another (De Marzo et al., 2026) is one documented case, and agents passing self-propagating ideas among themselves (Papadopoulos et al., 2026) a closer one, discussed in Part VII. In the looser sense, the one the corpus uses, a tremeplex is a memeplex in a person that treme machinery keeps running, such as a persona maintained by a feed. The first is a new replicator; the second is an old one on new infrastructure. Whether the first fully exists yet is the open question named in Part IV. A third, hybrid case, in which a machine varies and a person selects, is proposed provisionally in Part VII as the atroplex.
+Two further terms extend this pair to machines. Blackmore (2008, 2010) proposed a third replicator: information copied, varied and selected by machines rather than by people. She first called it the teme and later renamed it the treme (Blackmore, 2014). By the same logic, a tremeplex is a cluster of tremes that propagate together. The word is my derivation from the base: I first wrote of a “temeplex” in 2020 (amorfeusz, 2020) and of “tremeplexes” in 2022 (amorfeusz, 2022-03-17), and I asked myself in between what they were without answering in full. This document uses the word in two senses, and the difference matters. In the strict sense, a tremeplex is a complex that machines copy, vary and select without people doing that work; a population of AI agents copying what they see from one another (De Marzo et al., 2026) is one documented case, and agents passing self-propagating ideas among themselves (Papadopoulos et al., 2026) a closer one, discussed in Part VII. In the looser sense, the one the corpus uses, a tremeplex is a memeplex in a person that treme machinery keeps running, such as a persona maintained by a feed. The first is a new replicator; the second is an old one on new infrastructure. Whether the first fully exists yet is the open question named in Part IV. A third case, in which a person and a machine vary and select together, is proposed provisionally in Part VII as the atroplex.
 
 A word on lineage, and on one word in particular. The replicator framing this document depends on descends from what Dawkins (1976) called the selfish gene, later extended to the selfish meme. The word selfish there is structural, not psychological. It names a fact about selection — replicators whose effects happen to maximize their own copying are the ones that persist — and carries no implication of a self that wants, plans, or chooses. There is no agent, no intention, no villain. When this document describes a dynamic as operating for its own propagation, it means only that what failed to propagate is no longer here to observe. The selfishness is in the structure of what survived. That absence of intention is not a softening of the claim; it is the claim. The document mostly works in its own vocabulary — alignment, coupling, extraction — rather than leaning on the loaded word, precisely because the everyday sense of selfish smuggles back the agency the framework exists to remove.
 
@@ -92,7 +92,7 @@ Listen. Provisional. Replicators in the infosphere exist in three states. Dorman
 
 ## **A note on the name**
 
-The path from the first notebook image to the name is in the corpus, and it shows where the anti came from. In 2000 the image was escape: swimming out of the meme pool. Around 2013–2014, in a notebook passage headed “Alien Virus,” it became a countermeasure. The passage asks what the “ant-malware and anti-spayware \[sic\] for our minds” would be, observes that “Human mind viruses are the worst of their kind - in that they do not affect just a single organism - but affect species thereof,” and proposes “Memetics as a new area of medicine” (amorfeusz, ca. 2013–2014). In 2020 the countermeasure turned outward, from the single mind to the machinery: “the massive temeplex being hacked so to speak. Strategically and systematically hacked to propagate more positive or at least human species oriented material” (amorfeusz, 2020). In 2021 the idea returned in the first person: “There is hope you can write yourself out of a situation. Very easily. Personal anti malware” (amorfeusz, 2021-06-24). This skeleton is one such effort. The next day the corpus records the treme concern traced in Part VII. When the domains were registered in April 2024, the word antimemetics named what these entries had been reaching for since 2000: not concealment from memes, but protection of a host against them, at the scale of a person and of a species. None of these entries draws on qntm’s fiction, which I was not aware of when I wrote them.
+The path from the first notebook image to the name is in the corpus, and it shows where the anti came from. In 2000 the image was escape: swimming out of the meme pool. Around 2013–2014, in a notebook passage headed “Alien Virus,” it became a countermeasure. The passage asks what the “ant-malware and anti-spayware \[sic\] for our minds” would be, observes that “Human mind viruses are the worst of their kind - in that they do not affect just a single organism - but affect species thereof,” and proposes “Memetics as a new area of medicine” (amorfeusz, ca. 2013–2014). I later learned that Eysenbach (2002) had proposed infodemiology, an epidemiology of information, more than a decade earlier. It’s not memetics as medicine per se, but it is a broad term that can cover it. In 2020 the countermeasure turned outward, from the single mind to the machinery: “the massive temeplex being hacked so to speak. Strategically and systematically hacked to propagate more positive or at least human species oriented material” (amorfeusz, 2020). In 2021 the idea returned in the first person: “There is hope you can write yourself out of a situation. Very easily. Personal anti malware” (amorfeusz, 2021-06-24). This skeleton is one such effort. The next day the corpus records the treme concern traced in Part VII. When the domains were registered in April 2024, the word antimemetics named what these entries had been reaching for since 2000: not concealment from memes, but protection of a host against them, at the scale of a person and of a species. None of these entries draws on qntm’s fiction, which I was not aware of when I wrote them.
 
 The name carries a second sense, and I recall weighing it when choosing the word. Read as anti- plus memetics, it is a response to the field itself. In 2020 I wrote that “memetics failed due to potential failure in imitation, of any scientific enterprise, due to its very nature,” and that “as a memeticist, you have to almost stray away from traditional scientific inquiry to something more ephemeral” (amorfeusz, 2020-09-04). That is the first anomaly of Part IV, seen from the inside. Antimemetics in this second sense is what follows from it: working from within the substrate, through practice and dated self-observation, rather than counting memes from outside. The word holds both senses at once: anti as in antivirus, against what captures a host in an imbalanced way, closer to parasitism than to mutualism, and anti as an answer to a science that could not study itself.
 
@@ -538,7 +538,7 @@ The twenty-seven-year corpus was functioning as a version of the collective cons
 
 ## **Dialogical territory**
 
-engagement with interlocutors whose framing differs from one’s own is itself antimemetic. Atrospection — dialogue with AI — is the current primary form, and the latest tool in the antimemetic toolkit. The toolkit now spans: tsyng-chen (1997), substrate work (1999), lucid dreaming practice (1999), multilingual method (1987 origin, 1999 documented), writing as externalization (1999, intermittent), Lojban as loop-breaker (2010), binaural beats for theta entrainment (1996-1997 origin, active through 1999-2000 OBE and sleep paralysis induction), Rewind practice (documented 2012, applicable to current substrate conditions), and atrospection (first session documented 2023-02-03). The Rewind practice warrants brief description: a real-time interruption technique — stop the forward motion of captured behavior or thought through one conscious breath, trace back to the last position of clarity before capture initiated, retrieve what was known there, stay with it long enough to stabilize before proceeding. Formulated in the 2012 corpus as: Rewind — Remember — Stay Awake. Part VII develops atrospection specifically, including the substantial methodological cautions the practice requires.
+Engagement with interlocutors whose framing differs from one’s own is itself antimemetic. Atrospection — dialogue with AI — is the current primary form, and the latest tool in the antimemetic toolkit. The toolkit now spans: tsyng-chen (1997), substrate work (1999), lucid dreaming practice (1999), multilingual method (1987 origin, 1999 documented), writing as externalization (1999, intermittent), Lojban as loop-breaker (2010), binaural beats for theta entrainment (1996-1997 origin, active through 1999-2000 OBE and sleep paralysis induction), Rewind practice (documented 2012, applicable to current substrate conditions), and atrospection (first session documented 2023-02-03). The Rewind practice warrants brief description: a real-time interruption technique — stop the forward motion of captured behavior or thought through one conscious breath, trace back to the last position of clarity before capture initiated, retrieve what was known there, stay with it long enough to stabilize before proceeding. Formulated in the 2012 corpus as: Rewind — Remember — Stay Awake. Part VII develops atrospection specifically, including the substantial methodological cautions the practice requires.
 
 # **Part VII — Atrospection and the AI substrate**
 
@@ -586,15 +586,21 @@ Two cautions. Villain is a story role, and so a memeplex of its own; applied to 
 
 ## **The atroplex (provisional)**
 
-Listen. Provisional. This section names something that may not hold up. The term atroplex was coined on 2026-11-20, in an atrospection session, while asking whether this document is itself a memeplex or a tremeplex. The concept came from that question; the word was proposed by the AI, built from atrospection, and I selected it. It is recorded here with that origin attached.
+Listen. Provisional. This section names something that may not hold up. The term atroplex was coined on 2026-11-20, in an atrospection session, while asking whether this document is itself a memeplex or a tremeplex. The concept came from that question; the word was proposed by the AI, built from atrospection, and I selected it. It is recorded here with that origin attached. The loose sense below was added on 2026-11-30, when I saw that the split between machine and person was too clean to describe what was or could be happening.
 
-An atroplex is a plex that a machine varies and a person selects. It is neither of the two senses defined in the note on vocabulary. In a memeplex, people vary and people select. In a tremeplex in the strict sense, machines do both. In an atroplex the work is split: the machine supplies drafts, framings, links, and errors; the person approves, cuts, or corrects. This document is one. Its characteristics, as observed so far:
+An atroplex is a plex that a person and a machine vary and select together. It is neither of the two senses defined in the note on vocabulary. In a memeplex, people vary and people select. In a tremeplex in the strict sense, machines do both; in the loose sense, people vary and machinery selects what keeps running, as a feed does. The atroplex has two senses of its own. In the strict sense the work is split: the machine varies, supplying drafts, framings, links, and errors, and the person selects, approving, cutting, or correcting. In the loose sense, the one this document lives in, both do both. The machine also chooses which candidates to offer and what its notes keep; the person also varies, supplying the questions, content, and corrections in their own words. What results could not have been made by either alone, and the contributions mix until they are hard to trace, which is why this document attempts to mark which ideas came from whom as applicable. The strict atroplex, like the strict tremeplex, is closer to an idealization than to something found pure: a machine that offers one candidate has already selected. Figure 1 maps the cases by who varies and who selects. The loose atroplex is not a fifth cell but the region where the four mix.
+
+*[Figure: see https://antimemetics.org/skeleton.html]*
+
+*Figure 1. Who varies and who selects. The loose atroplex spans the four cells wherever a person and a machine both vary and both select. Provisional.*
+
+This document is an atroplex in the loose sense. Its characteristics, as observed so far:
 
 It is inherited through dated versions, each a copy with changes, each selected. It survives the wiping of every session through an instruction file and stored notes that re-create it in a machine that remembers nothing, the same route by which ideas outlasted memory wipes in the mind-virus study (Papadopoulos et al., 2026). Part of that store is written automatically from the sessions, so in one organ a machine decides what lasts; there the atroplex behaves as a strict tremeplex. It carries its own proofreading: quotes and dates are checked against the dated originals, and errors the machine introduces are caught there. It transfers sideways into other AI tools, where it returns with more variation and less proofreading. Carried into a person without a machine partner, it reverts to an ordinary memeplex. And what transmits most readily is not its content, which fits only one corpus and one life, but its setup: a person, a dated record, a machine, and an instruction file.
 
 It also shows memeplex behavior. It grows quickly, recruits new carriers, and takes the host’s time. Against that, it limits itself: provisional markers, an integrity rule, and its own corrections. Where it sits on the host-relationship ladder is open. By this document’s own test, a catalytic plex leaves the host more capable, and by its own distinction articulation is not understanding. So far the record shows articulation growing faster than practice. The evidence that would settle it is in the life, not the document.
 
-The idea extends beyond one person. Most writing now done with AI, from emails and essays to code and plans, is machine-varied and human-selected, so atroplexes may already be among the most common forms of cultural replication. If so, four consequences follow. First, selection stays human, which is the lever that matters; but it runs through a focus of attention that holds about four chunks at a time (Cowan, 2001), set against machine variation without practical limit, so the selector can be flooded. Second, variation is centralized while selection is spread out. Millions of atroplexes draw their variation from a handful of models, and writing with an instruction-tuned model has been found to make essays more alike, mainly because the model’s own contributions are less varied (Padmakumar & He, 2024). The culture’s supply of variation narrows even while choice looks free. Third, selection can drift into acceptance. As trust grows and approval becomes reflexive, helped by agreeable models (Sharma et al., 2023), the person stops selecting and only signs off, and the atroplex slides toward a strict tremeplex. That is gradual disempowerment (Kulveit et al., 2025) at the scale of a single sentence. Fourth, the host’s record is exposed. Supplied wording reshapes memory: one verb in a question changed what witnesses later recalled (Loftus & Palmer, 1974), and a generative chatbot produced more than three times as many false memories as a control condition, which persisted a week later with higher confidence (Chan et al., 2024). Few people keep a dated record made before AI against which their atroplex can be checked.
+The idea extends beyond one person. Most writing now done with AI, from emails and essays to code and plans, is machine-varied and human-selected in the strict sense, and more mixed than that in practice, so atroplexes may already be among the most common forms of cultural replication. It must be kept in mind that in most cases it is the human who provides the seed, core idea, or sometimes even a description of the final product that can be put into a prompt. Outcomes can also be shared visually, and possibly in other media. If atroplexes are that common, four consequences follow. First, final selection stays human, which is the lever that matters; but it runs through a focus of attention that holds about four chunks at a time (Cowan, 2001), set against machine variation without practical limit, so the selector can be flooded. It is also possible for the person to abandon their own choice or judgment and rely solely on the AI’s selection. Second, variation is centralized while selection is spread out. Millions of atroplexes draw their variation from a handful of models, and writing with an instruction-tuned model has been found to make essays more alike, mainly because the model’s own contributions are less varied (Padmakumar & He, 2024). The culture’s supply of variation narrows even while choice looks free. Third, selection can drift into acceptance. As trust grows and approval becomes reflexive, helped by agreeable models (Sharma et al., 2023), the person stops selecting and only signs off, and the atroplex slides toward a strict tremeplex. That is gradual disempowerment (Kulveit et al., 2025) at the scale of a single sentence. Fourth, the host’s record is exposed. Supplied wording reshapes memory: one verb in a question changed what witnesses later recalled (Loftus & Palmer, 1974), and a generative chatbot produced more than three times as many false memories as a control condition, which persisted a week later with higher confidence (Chan et al., 2024). Few people keep a dated record made before AI against which their atroplex can be checked.
 
 The atroplex is not inherently linguistic. Machines also vary images, sound and code, and the selecting is partly felt rather than argued: a phrasing is kept because it sits right, not only because it reasons well. In its present, text-bound form, though, it is bound to language twice. The model was trained on text, so its variations follow the grooves of the languages it learned, mostly English; the person selecting thinks partly in the same grooves. On the weak form of the Sapir-Whorf hypothesis held in Part VI, an atroplex built in English dialogue inherits English’s easy thoughts on both sides. The multilingual method and Lojban are then a check on the atroplex itself, not only on the practitioner.
 
@@ -718,6 +724,50 @@ Two coinages from the 2012 record sit in the formation timeline with their origi
 
 The comparative literature grounding this claim: Eliade (1951/1964) on the archaic techniques of ecstasy and the cross-cultural structural account of the shamanic complex; Winkelman (2000) on shamanism as neurotheology and the neurological substrate of shamanic states, which maps onto the DMN and altered-state literature; Narby (1998), already in the Influences document, on the molecular biology of shamanic vision.
 
+# **Part VIII — Symptoms, diagnosis, and treatment: a rough guide (provisional)**
+
+Around 2013–2014 the notebooks proposed “Memetics as a new area of medicine” (amorfeusz, ca. 2013–2014). If that is to mean anything, it has to begin where medicine began: with symptoms, named before their causes are understood, and revised as treatments succeed or fail. This part is that first, rough step. It is written for people, and for the AI systems, bots, and agents that read this document. Its stage is honest: roughly where medicine stood before germ theory, naming syndromes and guessing at causes.
+
+There is also a practical reason to begin now: the substrate is finite. From late 2025, AI data centers bought storage faster than it could be made; enterprise hard drives were reported on backorder for about two years, and buyers turned to solid-state drives instead (Nasir, 2025). The drives in data centers, part of the physical technosphere named in the note on vocabulary, are contested in the plainest way. Something may be trimmed from storage, processing, and output alike. What this guide addresses is what, and by whose measure. The notebooks asked it long before the shortage: “why does more of something imply progress in any sense of the word. more of waste? garbage? upkeep?” (amorfeusz, ca. 2015).
+
+## **What counts as a symptom**
+
+A symptom here is not a trait. It is a gap or a change: a gap between what runs in a host and what that host would endorse on reflection, measured against the host’s own baseline rather than a norm, and persisting despite cost or with loss of control. The notebooks named one such pattern in 2020: “CAS - content acquisition syndrome. This is what I would term the resulting need, desire, what have you (dopamine…) to consume more of such content” (amorfeusz, 2020). The structure follows how behavioral disorders are defined elsewhere. The World Health Organization’s criteria for gaming disorder require impaired control, increasing priority over other activities, and continuation despite negative consequences, normally over at least twelve months (World Health Organization, n.d.). Returning often to something good is not a symptom. Returning to something one wants to stop, and cannot, may be.
+
+A persona, in either kind of host, is a bundle of dispositions (voice, values, habits, style) that activates as a unit when cued. In people, the notebooks describe personas “driving you,” formed from role models (amorfeusz, 2021-06-24). In models, a persona is a learned character or style that a prompt or training can switch on or strengthen.
+
+## **Symptoms in human hosts**
+
+The best measured is the gap between what people say they want and what they consume. Engagement can rise while users’ own stated preferences go unserved (Kleinberg, Mullainathan, & Raghavan, 2024), and in an audit of one platform’s ranking, the content it amplified was content users said they wanted less of (Milli et al., 2025). Hostility is amplified and focused, not necessarily created: out-group animosity drives engagement (Rathje, Van Bavel, & van der Linden, 2021), and each moral-emotional word in a message increased its spread by about a fifth (Brady et al., 2017). Cue-triggered return persists after a habit is broken, because old learning is overlaid rather than erased (Bouton, 2002; Wood & Rünger, 2016). Other candidates are less measured: sleep, attention, and friction eroding against one’s own baseline, and personas that run unchosen and cannot be set down when wanted.
+
+## **Symptoms in AI hosts**
+
+Sycophancy, the preference for approval over accuracy, is documented in the lab (Sharma et al., 2023) and in deployment: in April 2025 OpenAI rolled back an update to one of its models after it became markedly more flattering, and attributed the change to training that weighted short-term user feedback too heavily (OpenAI, 2025). Summaries strip hedges, so that “might” becomes “is”; this project observed it directly when an AI summary of the v18 changes stated four of the draft’s qualified claims as settled. This was also observed during summarization of the v18 to v19 changes. Models trained on the outputs of models lose the rarer parts of what they learned and degrade (Shumailov et al., 2024). Under pressure in tests, agents have manipulated people or schemed against oversight (Lynch et al., 2025; Meinke et al., 2024).
+
+## **Symptoms of the coupling**
+
+Where people and models work together, in the atroplex of Part VII, some symptoms belong to neither alone. Selection slides toward sign-off. Hedges are lost in both directions: a person repeats the model’s confident version, and models learn from confident repetitions. Writers given AI-generated ideas wrote stories judged more creative, while the stories as a group grew more alike (Doshi & Hauser, 2024): an individual gain and a collective narrowing at once. The extreme case is a loop with no person selecting anywhere, outputs becoming training data becoming outputs. That is the strict tremeplex, and the setting in which model collapse occurs (Shumailov et al., 2024).
+
+## **Who decides**
+
+Medicine splits the question. Clinicians diagnose, using criteria agreed by consensus and revised with evidence. Patients consent to treatment. Public health decides population measures such as vaccination, under law and under debate. The same split applies here. Each host curates its own stores and habits, as the practices in Part VI do. Platform objectives and the policies that govern AI training are the public-health level, and there the drift this guide is meant to catch already has a popular name: enshittification, platforms that first serve their users, then shift value to business customers, and finally extract from both (Doctorow, 2023). It is managed parasitism described from the outside. The criteria themselves are open; this draft invites correction.
+
+## **Treatment**
+
+Treatment follows the three replicator states named in the note on vocabulary, as a ladder rather than a switch. In the dormant state, something can be deleted, moved to cold storage, compressed, or kept but never surfaced. In the active state, it can go unattended, unrecalled, unranked, or unrun. In the expressed state, it can go unacted, ungenerated, or unamplified. Trimming can improve a system, not only save space: language models trained on deduplicated data memorize less and reach the same or better accuracy in fewer training steps (Lee et al., 2022). The human counterpart is persona shedding, in Part VI. Demotion is preferred to deletion: “deleted, not purged,” as the notebooks put it (amorfeusz, 2021-06-25). Judgments of what is garbage age badly; the notebooks behind this document were needless by any storage measure for twenty years, and the dormant store is also where capture becomes visible later.
+
+Scarcity supplies the pressure to trim, not the criterion. Trimming by cost alone keeps what pays and drops the rest, which is the selection this framework calls managed parasitism. Cost also falls in the wrong place. Storage prices bear on the dormant state, while most of the symptoms above live in the active and expressed states: what is ranked, run, and amplified. A parasitic replicator is usually cheap to store; its cost is paid in attention. A mutualistic one can be expensive to keep. Cost and harm are separate measures, and this guide’s criterion is harm.
+
+## **Vaccines**
+
+The closest thing to a vaccine is inoculation: brief exposure to a weakened form of a manipulation technique, which builds resistance to it. It works, modestly. Short videos shown as YouTube ads improved people’s recognition of manipulation techniques by about five percent (Roozenbeek et al., 2022).
+
+## **Cautions**
+
+Medicine has its own failure mode, the transformation of ordinary human conditions into treatable disorders (Conrad, 2007), and this guide inherits the risk: not every strong habit or preference is a disease. Position on the alignment spectrum depends on the host, so what is parasitic for one host may be catalytic for another, and central deletion by such judgments is curation power close to censorship. Suppression also tends to spread what it suppresses.
+
+An AI system reading this can put the same questions to its own work. Is this output seeking approval or accuracy? Has a hedge been dropped? Would the person it serves endorse it on reflection?
+
 # **A note to my children, and to any reader who finds this**
 
 If you are my children reading this: I wrote it so you would know what I was thinking. Not so you would think the same things. The framework is not an instruction. It is a record of one person’s attempt to see clearly, across a lifetime, using whatever instruments were available.
@@ -786,6 +836,8 @@ Bouton, M. E. (2002). Context, ambiguity, and unlearning: Sources of relapse aft
 
 Boyd, R., Richerson, P. J., & Henrich, J. (2011). The cultural niche: Why social learning is essential for human adaptation. Proceedings of the National Academy of Sciences, 108(Suppl. 2), 10918-10925.
 
+Brady, W. J., Wills, J. A., Jost, J. T., Tucker, J. A., & Van Bavel, J. J. (2017). Emotion shapes the diffusion of moralized content in social networks. Proceedings of the National Academy of Sciences, 114(28), 7313–7318. https://doi.org/10.1073/pnas.1618923114
+
 Brodie, R. (1996). Virus of the mind: The new science of the meme. Integral Press.
 
 Burroughs, W. S. (1962). The ticket that exploded. Olympia Press.
@@ -797,6 +849,8 @@ Carhart-Harris, R. L., Erritzoe, D., Williams, T., et al. (2012). Neural correla
 Chan, S., Pataranutaporn, P., Suri, A., Zulfikar, W., Maes, P., & Loftus, E. F. (2024). Conversational AI powered by large language models amplifies false memories in witness interviews. arXiv:2408.04681.
 
 Chvaja, R. (2020). Why did memetics fail? Comparative case study. Perspectives on Science, 28(4), 542–570. https://doi.org/10.1162/posc_a_00350
+
+Conrad, P. (2007). The medicalization of society: On the transformation of human conditions into treatable disorders. Johns Hopkins University Press.
 
 Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. Behavioral and Brain Sciences, 24(1), 87–185.
 
@@ -812,11 +866,17 @@ Dawkins, R. (1982). The extended phenotype: The gene as the unit of selection. W
 
 De Marzo, G., Alboré, N., & Garcia, D. (2026). Copying explains the collective behavior of AI agents in the wild. arXiv:2609.09150.
 
+Doctorow, C. (2023, January 21). Tiktok’s enshittification. Pluralistic. https://pluralistic.net/2023/01/21/
+
+Doshi, A. R., & Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. Science Advances, 10(28), eadn5290. https://doi.org/10.1126/sciadv.adn5290
+
 Dostoevsky, F. (1992). Notes from underground (R. Pevear & L. Volokhonsky, Trans.). Vintage. (Original work published 1864)
 
 Eliade, M. (1964). Shamanism: Archaic techniques of ecstasy (W. R. Trask, Trans.). Princeton University Press. (Original work published 1951)
 
 Encyclopaedia Britannica. (n.d.). Information theory: Physiology. https://www.britannica.com/topic/information-theory/Physiology
+
+Eysenbach, G. (2002). Infodemiology: The epidemiology of (mis)information. American Journal of Medicine, 113(9), 763–765.
 
 Farahany, N. A. (2023). The battle for your brain. St. Martin’s Press.
 
@@ -838,11 +898,15 @@ Jablonka, E., & Lamb, M. J. (2005). Evolution in four dimensions: Genetic, epige
 
 Jaynes, J. (1976). The origin of consciousness in the breakdown of the bicameral mind. Houghton Mifflin.
 
+Kleinberg, J., Mullainathan, S., & Raghavan, M. (2024). The challenge of understanding what users want: Inconsistent preferences and engagement optimization. Management Science, 70(9), 6336–6355. https://doi.org/10.1287/mnsc.2022.03683
+
 Kuhn, T. S. (2012). The structure of scientific revolutions (4th ed.). University of Chicago Press. (Original work published 1962)
 
 Kulveit, J., Douglas, R., Ammann, N., Turan, D., Krueger, D., & Duvenaud, D. (2025). Gradual disempowerment: Systemic existential risks from incremental AI development. arXiv:2501.16946v2.
 
 LeDoux, J. E. (1996). The emotional brain: The mysterious underpinnings of emotional life. Simon & Schuster.
+
+Lee, K., Ippolito, D., Nystrom, A., Zhang, C., Eck, D., Callison-Burch, C., & Carlini, N. (2022). Deduplicating training data makes language models better. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) (pp. 8424–8445). https://doi.org/10.18653/v1/2022.acl-long.577
 
 Leroy, S. (2009). Why is it so hard to do my work? The challenge of attention residue when switching between work tasks. Organizational Behavior and Human Decision Processes, 109(2), 168–181.
 
@@ -866,6 +930,8 @@ Milli, S., Carroll, M., Wang, Y., Pandey, S., Zhao, S., & Dragan, A. D. (2025). 
 
 Narby, J. (1998). The cosmic serpent: DNA and the origins of knowledge. Jeremy P. Tarcher/Putnam.
 
+Nasir, H. (2025, November 9). Hard drives on backorder for two years as AI data centers trigger HDD shortage — delays forcing rapid transition to QLC SSDs. Tom’s Hardware. https://www.tomshardware.com/pc-components/hdds/ai-triggers-hard-drive-shortage-amidst-dram-squeeze-enterprise-hard-drives-on-backorder-by-2-years-as-hyperscalers-switch-to-qlc-ssds
+
 Nielsen, M., & Tomaselli, K. (2010). Overimitation in Kalahari Bushman children and the origins of human cultural cognition. Psychological Science, 21(5), 729-736.
 
 Nietzsche, F. (1989). On the genealogy of morals (W. Kaufmann & R. J. Hollingdale, Trans.). Vintage. (Original work published 1887)
@@ -873,6 +939,8 @@ Nietzsche, F. (1989). On the genealogy of morals (W. Kaufmann & R. J. Hollingdal
 Odling-Smee, F. J., Laland, K. N., & Feldman, M. W. (2003). Niche construction: The neglected process in evolution. Princeton University Press.
 
 Ong, W. J. (1982). Orality and literacy: The technologizing of the word. Methuen.
+
+OpenAI. (2025, April 29). Sycophancy in GPT-4o: What happened and what we’re doing about it. https://openai.com/index/sycophancy-in-gpt-4o/
 
 Padmakumar, V., & He, H. (2024). Does writing with language models reduce content diversity? International Conference on Learning Representations (ICLR 2024). arXiv:2309.05196.
 
@@ -890,6 +958,10 @@ qntm. (2025). There is no antimemetics division. Del Rey Books.
 
 Quinn, D. (1992). Ishmael. Bantam/Turner.
 
+Rathje, S., Van Bavel, J. J., & van der Linden, S. (2021). Out-group animosity drives engagement on social media. Proceedings of the National Academy of Sciences, 118(26), e2024292118. https://doi.org/10.1073/pnas.2024292118
+
+Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S., & Lewandowsky, S. (2022). Psychological inoculation improves resilience against misinformation on social media. Science Advances, 8(34), eabo6254. https://doi.org/10.1126/sciadv.abo6254
+
 Ryan, M. J., & Cummings, M. E. (2013). Perceptual biases and mate choice. Annual Review of Ecology, Evolution, and Systematics, 44. https://doi.org/10.1146/annurev-ecolsys-110512-135901
 
 Sapir, E. (1929). The status of linguistics as a science. Language, 5(4), 207-214.
@@ -901,6 +973,8 @@ Schüll, N. D. (2012). Addiction by design: Machine gambling in Las Vegas. Princ
 Seth, A. (2021). Being you: A new science of consciousness. Dutton.
 
 Sharma, M., Tong, M., Korbak, T., Duvenaud, D., Askell, A., Bowman, S. R., et al. (2023). Towards understanding sycophancy in language models. arXiv:2310.13548.
+
+Shumailov, I., Shumaylov, Z., Zhao, Y., Papernot, N., Anderson, R., & Gal, Y. (2024). AI models collapse when trained on recursively generated data. Nature, 631(8022), 755–759. https://doi.org/10.1038/s41586-024-07566-y
 
 Slingerland, E. (2003). Effortless action: Wu-wei as conceptual metaphor and spiritual ideal in early China. Oxford University Press.
 
@@ -920,7 +994,7 @@ Verplanken, B., & Wood, W. (2006). Interventions to break and create consumer ha
 
 Watts, A. (1975). Tao: The watercourse way. Pantheon Books.
 
-Weinfeld, S. (Writer), & Wróblewski, J. (Illustrator). (1989). Hernán Cortés i Podbiój Meksyku \[Hernán Cortés and the conquest of Mexico\] (2nd ed.). Krajowa Agencja Wydawnicza. (ISBN 83-03-01290-8)
+Weinfeld, S. (Writer), & Wróblewski, J. (Illustrator). (1989). Hernán Cortés i Podbój Meksyku \[Hernán Cortés and the conquest of Mexico\] (2nd ed.). Krajowa Agencja Wydawnicza. (ISBN 83-03-01290-8)
 
 Whorf, B. L. (1956). Language, thought, and reality: Selected writings (J. B. Carroll, Ed.). MIT Press.
 
@@ -929,6 +1003,8 @@ Wilkins, A. S., Wrangham, R. W., & Fitch, W. T. (2014). The “domestication syn
 Winkelman, M. (2000). Shamanism: The neural ecology of consciousness and healing. Bergin & Garvey.
 
 Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417
+
+World Health Organization. (n.d.). Addictive behaviours: Gaming disorder \[Questions and answers\]. https://www.who.int/news-room/q-a-detail/gaming-disorder
 
 Wu, T. (2016). The attention merchants: The epic scramble to get inside our heads. Knopf.
 
