@@ -352,6 +352,9 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; }
 .gl-item { padding: .9rem 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 1rem; }
 .gl-item dt { font-weight: 700; margin-bottom: .25rem; }
 .gl-item dd { margin: 0; line-height: 1.6; }
+.gl-item dd p { margin: 0 0 .5rem; }
+.gl-item dd p:last-child { margin-bottom: 0; }
+.gl-sub { font-family: var(--sans); font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-top: .7rem !important; }
 .gl-item:target { background: var(--prov-bg); }
 .gl-link { font-family: var(--sans); font-size: .78rem; white-space: nowrap; }
 .gl-note { font-family: var(--sans); font-size: .82rem; color: var(--muted); margin-top: 1.5rem; }
