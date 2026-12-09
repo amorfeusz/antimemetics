@@ -439,3 +439,6 @@ body.book .topnav { position: relative; z-index: 2; }
   .bk-switch a { box-shadow: none; }
 }
 .muted { color: var(--muted); }
+
+.draft-header .formats { font-family: var(--sans); font-size: .85rem; color: var(--muted); margin-top: .4rem; }
+.draft-header .formats a { color: inherit; }
