@@ -1,11 +1,11 @@
 # Antimemetics: The Skeleton
 
-*On copying that captures its hosts, in minds and in machines, and on working against it. A speculative synthesis, revised over time.*
+*On understanding copying, in minds and in machines, and on working against the kind that captures its hosts. A speculative synthesis, revised over time.*
 
 Published at **[antimemetics.org](https://antimemetics.org)**.
 
 "Antimemetics" here is the author's own term for work against copying that captures its hosts unevenly. It is unrelated to qntm's fiction (*There Is No Antimemetics Division*), where the word means information that erases itself. The draft explains the difference in "A note on the name."
 
-This repository holds the public drafts. Each version is kept as published, under `versions/`, and the Word file for each is under `downloads/`. The draft is revised over time; the commit history is the record of what changed and when.
+This repository holds the public drafts. The current version is at the top level, with its Word, PDF and EPUB files under `downloads/`. The draft is revised over time; earlier versions are in the commit history of `skeleton.md`, which is the record of what changed and when.
 
 Author: amorfeusz.
