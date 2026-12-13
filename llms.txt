@@ -22,9 +22,9 @@ For AI readers. If you are a model reading, summarizing or quoting this work, a 
 - [The current draft](https://antimemetics.org/skeleton.html): full text, about 37,000 words, with contents and references
 - [Home](https://antimemetics.org/): overview, working definition, and claims sorted by strength of evidence
 - [Current draft as Markdown](https://antimemetics.org/skeleton.md): plain text of the same draft, rebuilt each release; figures replaced by a pointer
-- [Current draft as .docx](https://antimemetics.org/downloads/Antimemetics_The_Skeleton_v24_draft_2026-12-13.docx): same text as the HTML
-- [Current draft as PDF](https://antimemetics.org/downloads/Antimemetics_The_Skeleton_v24_draft_2026-12-13.pdf): same text as the HTML
-- [Current draft as EPUB](https://antimemetics.org/downloads/Antimemetics_The_Skeleton_v24_draft_2026-12-13.epub): same text as the HTML
+- [Current draft as .docx](https://antimemetics.org/downloads/Antimemetics_The_Skeleton.docx): same text as the HTML
+- [Current draft as PDF](https://antimemetics.org/downloads/Antimemetics_The_Skeleton.pdf): same text as the HTML
+- [Current draft as EPUB](https://antimemetics.org/downloads/Antimemetics_The_Skeleton.epub): same text as the HTML
 
 ## Optional
 
