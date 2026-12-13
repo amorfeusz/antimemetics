@@ -32,22 +32,39 @@
     send('load');
 
     var marks = [25, 50, 75, 100];
+    var target = null;
+    function room(el) { return el ? el.scrollHeight - el.clientHeight : 0; }
+    function pick() {
+      var se = document.scrollingElement || document.documentElement;
+      if (room(se) > 0) return se;
+      if (room(target) > 0) return target;
+      var best = null, size = 0, all = document.body ? document.body.getElementsByTagName('*') : [];
+      for (var i = 0; i < all.length; i++) {
+        var el = all[i];
+        if (el.scrollHeight > el.clientHeight && el.scrollHeight > size) {
+          var oy = window.getComputedStyle(el).overflowY;
+          if (oy === 'auto' || oy === 'scroll') { best = el; size = el.scrollHeight; }
+        }
+      }
+      target = best;
+      return best || se;
+    }
     function depth() {
       try {
-        var d = document.documentElement, b = document.body;
-        var max = Math.max(d.scrollHeight, b ? b.scrollHeight : 0) - window.innerHeight;
+        var el = pick();
+        var max = room(el);
         if (max <= 0) return;
-        var pct = ((window.scrollY || d.scrollTop || 0) / max) * 100;
+        var pct = ((el.scrollTop || window.scrollY || 0) / max) * 100;
         for (var i = 0; i < marks.length; i++) {
           if (pct >= marks[i] - 0.5) send('read' + marks[i]);
         }
       } catch (e) {}
     }
     var timer;
-    window.addEventListener('scroll', function () {
+    document.addEventListener('scroll', function () {
       clearTimeout(timer);
       timer = setTimeout(depth, 250);
-    }, { passive: true });
+    }, { passive: true, capture: true });
 
     function hookAudio(a) {
       if (a.__wdw) return;
