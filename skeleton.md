@@ -1,10 +1,10 @@
-<!-- Text of the v24 draft of 2026-12-13, generated from the published .docx. Web version: https://antimemetics.org/skeleton.html . This file's GitHub history shows each version's text and what changed. -->
+<!-- Text of the v25 draft of 2026-12-16, generated from the published .docx. Web version: https://antimemetics.org/skeleton.html . This file's GitHub history shows each version's text and what changed. -->
 
 **Antimemetics: The Skeleton**
 
 by amorfeusz
 
-*A speculative synthesis — v24 draft — 2026-12-13*
+*A speculative synthesis — v25 draft — 2026-12-16*
 
 The current version is always at antimemetics.org/skeleton.html
 
@@ -102,9 +102,13 @@ A refinement on mechanism and labels. Consumed memes shape the substrate by one 
 
 ## **A note on the name**
 
-The path from the first notebook image to the name is in the corpus, and it shows where the anti came from. In 2000 the image was escape: swimming out of the meme pool. Around 2013–2014, in a notebook passage headed “Alien Virus,” it became a countermeasure. The passage asks what the “ant-malware and anti-spayware \[sic\] for our minds” would be, observes that “Human mind viruses are the worst of their kind - in that they do not affect just a single organism - but affect species thereof,” and proposes “Memetics as a new area of medicine” (amorfeusz, ca. 2013–2014). I later learned that Eysenbach (2002) had proposed infodemiology, an epidemiology of information, more than a decade earlier. It’s not memetics as medicine per se, but it is a broad term that can cover it. In 2020 the countermeasure turned outward, from the single mind to the machinery: “the massive temeplex being hacked so to speak. Strategically and systematically hacked to propagate more positive or at least human species oriented material” (amorfeusz, 2020). In 2021 the idea returned in the first person: “There is hope you can write yourself out of a situation. Very easily. Personal anti malware” (amorfeusz, 2021-06-24). This skeleton is one such effort. The next day the corpus records the treme concern traced in Part VII. When the domains were registered in April 2024, the word antimemetics named what these entries had been reaching for since 2000: not concealment from memes, but protection of a host against them, at the scale of a person and of a species. None of these entries draws on qntm’s fiction, which I was not aware of when I wrote them. I later learned that Asparouhova (2025) had published a non-fiction book under the same name, in which antimemes are “a broad category of self-censoring ideas that includes taboos”: important ideas that resist spreading, close to qntm’s sense. This draft uses the word for the effort to understand copying and how it shapes behavior, in minds and in machines, and to work against the kind that captures its hosts. It does not use the noun antimeme. As a concept in this framework it is not yet fully formed.
+The path from the first notebook image to the name is in the corpus, and it shows where the anti came from. In 2000 the image was escape: swimming out of the meme pool. Around 2013–2014, in a notebook passage headed “Alien Virus,” it became a countermeasure. The passage asks what the “ant-malware and anti-spayware \[sic\] for our minds” would be, observes that “Human mind viruses are the worst of their kind - in that they do not affect just a single organism - but affect species thereof,” and proposes “Memetics as a new area of medicine” (amorfeusz, ca. 2013–2014). I later learned that Eysenbach (2002) had proposed infodemiology, an epidemiology of information, more than a decade earlier. It’s not memetics as medicine per se, but it is a broad term that can cover it. In 2020 the countermeasure turned outward, from the single mind to the machinery: “the massive temeplex being hacked so to speak. Strategically and systematically hacked to propagate more positive or at least human species oriented material” (amorfeusz, 2020). In 2021 the idea returned in the first person: “There is hope you can write yourself out of a situation. Very easily. Personal anti malware” (amorfeusz, 2021-06-24). This skeleton is one such effort. The next day the corpus records the treme concern traced in Part VII. When the domains were registered in April 2024, the word antimemetics named what these entries had been reaching for since 2000: not concealment from memes, but protection of a host against them, at the scale of a person and of a species. None of these entries draws on qntm’s fiction, which I was not aware of when I wrote them. This draft uses the word for the effort to understand copying and how it shapes behavior, in minds and in machines, and to work against the kind that captures its hosts.
 
-The name carries a second sense, and I recall weighing it when choosing the word. Read as anti- plus memetics, it is a response to the field itself. In 2020 I wrote that “memetics failed due to potential failure in imitation, of any scientific enterprise, due to its very nature,” and that “as a memeticist, you have to almost stray away from traditional scientific inquiry to something more ephemeral” (amorfeusz, 2020-09-04). That is the first gap in Part IV, seen from the inside. Antimemetics in this second sense is what follows from it: working from within the substrate, through practice and dated self-observation, rather than counting memes from outside. The word holds both senses at once: anti as in antivirus, against what captures a host in an imbalanced way, closer to parasitism than to mutualism, and anti as an answer to a science that could not study itself.
+The word had a history I did not know. Before the fiction made it famous, anti-meme was in use among people who took memetics seriously, mostly in the direction I mean. The earliest use I have found is in a science-fiction serial of 1987, where one character says, “We have to start spreading anti-memes,” and another answers at once: “your only answer is to attach another set of strings!” (Flynn, 1987, p. 175). Through the 1990s and 2000s the word recurs in the memetics newsgroup and in print for a meme made to neutralize another or to protect against it. Grant’s lexicon (1990) had the same idea under another name, the vaccime: “Any meta-meme which confers resistance or immunity to one or more memes.” The longer form was in use too. In the memetics newsgroup in April 2000, Robin Faichney wrote that “meditation and Buddhist principles are the best anti-memetics I know” (Faichney, 2000): practices, not counter-ideas, named by the word this draft takes for its title. A novel of 2004 has antimemetics as a plural noun for defences against designed memes (Stewart & Cohen, 2004, p. 46). In neither is it yet the name of a field. The idea had its doubters. Harms (2004, p. 65) wrote of “periodic claims that memetics will make the world a better place, by creating an antimeme meme which will teach us to defend ourselves against the ravages of the selfish memes.” A second sense ran alongside. Gladwell (1997) called a cult that refused to recruit “an anti-meme meme,” and Nesse (2006) used anti-memes for ideas too dangerous to their speakers to spread. qntm’s fiction gave that second line its memory-erasing form in 2008, and in 2015 made Antimemetics the name of a division (qntm, 2025); Asparouhova (2025) carried it into non-fiction. I was reading memetics in 1999 and 2000, Lynch (1996) among others, and may have met the word then. I do not recall it, and it does not appear in my notebooks, where the countermeasure goes by other names until the domains were registered in 2024. My use owes nothing to the fiction, which I did not know. If it owes anything, it owes it to these earlier uses. Either way I arrive late, and I continue what was begun.
+
+In this framework an antimeme is an idea, practice, or arrangement that counters a capture that is parasitic rather than mutual and stops a pattern from replicating: internally by ending its rehearsal or enactment, and externally by halting its transmission, without needing to destroy it. Some act from outside, like an antibiotic; others strengthen the host’s own defenses, as inoculation does. The step from meme is short. If a meme is whatever is copied, and some of what is copied captures its hosts, then an antimeme is whatever works against that capture. It is known by what it does to the host, not by which meme it opposes: the host is left more able to choose what it copies. That is this framework’s answer to the objection in Flynn’s exchange. A counter-meme that only installs itself in the other’s place is another set of strings, and is not an antimeme in this sense. An antimeme that is itself an idea is still a meme, copied by the same engine that sees the trigger and not the cargo. This draft is one, and the caution under “Where this could be wrong” applies to it.
+
+The name carries a second sense, and I recall weighing it when choosing the word. Read as anti- plus memetics, it is a response to the field itself. In 2020 I wrote that “memetics failed due to potential failure in imitation, of any scientific enterprise, due to its very nature,” and that “as a memeticist, you have to almost stray away from traditional scientific inquiry to something more ephemeral” (amorfeusz, 2020-09-04). That is the first gap in Part IV, seen from the inside. Antimemetics in this second sense is what follows from it: working from within the substrate, through practice and dated self-observation, rather than counting memes from outside. The word holds both senses at once: anti as in antivirus, against what captures a host in an imbalanced way, closer to parasitism than to mutualism, and anti as an answer to a science that could not study itself. The two words have shared a fate. Meme left memetics for the internet, where in common use it now means a captioned picture; anti-meme left it for fiction, where it now means an idea that cannot be held in mind. Each time the sense that copied best overtook the one the field had made. Memetics could not keep its own terms from the process it described.
 
 Two outside accounts reach a similar place. The same year, Chvaja (2020) traced the failure to how memetics began: having inherited the gene-centered argument it was born to illustrate, memeticists spent their effort on what a meme physically is and on the assumption that memes spread at their hosts’ expense, rather than on testable hypotheses, while gene-culture coevolution set both aside and became the accepted account. A quarter century earlier, one of memetics’ leading advocates had conceded that cultural transmission might be Darwinian in fact and still escape a Darwinian science (Dennett, 1995, p. 346, as cited in Chvaja, 2020). Chvaja’s diagnosis is about method; mine is that the object resists the method. The two are compatible, and neither settles the other.
 
@@ -316,7 +320,7 @@ Dawkins (1976) framed memetic dynamics in terms general enough to apply to any r
 
 ## **4. Existing frameworks treat the resistance practice in parts**
 
-Cognitive sovereignty literature (Farahany, 2023) names the threats. Other work supplies parts of the practice: inoculation against persuasion (McGuire, 1961; Roozenbeek et al., 2022); cognitive immunology, which uses the same immune metaphors this draft uses (Norman, 2021); and tools for resisting the online environment, such as self-nudging (Kozyreva, Lewandowsky, & Hertwig, 2020) and critical ignoring (Kozyreva, Wineburg, Lewandowsky, & Hertwig, 2023). What these leave out is mostly the body: breath, sleep, diet, and the other substrate practices of Part VI. I call the combined practice antimemetic work. Distinguished from qntm’s (2025) fictional antimemetics: qntm’s antimemes are ideas with the property of resisting being held in mind. Antimemetic work in the present sense is something else: the deliberate cultivation of a cognitive and biological substrate on which captured memes cannot replicate efficiently and importantly loosen their hold. The practitioner is not hidden from the memetic field. The practitioner is fully exposed but has cultivated a substrate that most encountered memes cannot use. The work is ecological, not concealment-based. The term was arrived at independently; I became aware of qntm’s use only later, and the two meanings point in nearly opposite directions. The domain antimemetics.org was registered on April 18, 2024, which fixes the term’s use by that date at the latest; some earlier writing from that period was lost when the site’s WordPress draft installation was deleted. An early image of it is in the corpus from February 1, 2000 (“One can swim out of the meme pool”), an image of escape that later developed into the ecological practice described here; the word is documented from April 2024. Where the word came from is traced in the preface, in the note on the name.
+Cognitive sovereignty literature (Farahany, 2023) names the threats. Other work supplies parts of the practice: inoculation against persuasion (McGuire, 1961; Roozenbeek et al., 2022); cognitive immunology, which uses the same immune metaphors this draft uses (Norman, 2021); and tools for resisting the online environment, such as self-nudging (Kozyreva, Lewandowsky, & Hertwig, 2020) and critical ignoring (Kozyreva, Wineburg, Lewandowsky, & Hertwig, 2023). What these leave out is mostly the body: breath, sleep, diet, and the other substrate practices of Part VI. I call the combined practice antimemetic work. Distinguished from qntm’s (2025) fictional antimemetics: qntm’s antimemes are ideas with the property of resisting being held in mind. Antimemetic work in the present sense is something else: the deliberate cultivation of a cognitive and biological substrate on which captured memes cannot replicate efficiently and importantly loosen their hold. The practitioner is not hidden from the memetic field. The practitioner is fully exposed but has cultivated a substrate that most encountered memes cannot use. The work is ecological, not concealment-based. I chose the term without knowing qntm’s fiction, which I learned of only later; the two meanings point in nearly opposite directions. I cannot say the same of the earlier memetic uses set out in the note on the name. If my use owes anything, it owes it to them. The domain antimemetics.org was registered on April 18, 2024, which fixes the term’s use by that date at the latest; some earlier writing from that period was lost when the site’s WordPress draft installation was deleted. An early image of it is in the corpus from February 1, 2000 (“One can swim out of the meme pool”), an image of escape that later developed into the ecological practice described here; the word is documented from April 2024. Where the word came from is traced in the preface, in the note on the name.
 
 ## **5. The biological change mechanism has been named but not integrated**
 
@@ -344,7 +348,7 @@ A recent analysis from AI-risk research states the dependency behind this logic 
 
 Ranching has an older name: domestication. Read across this document, it is the strategy that has come to predominate wherever hosts are slow to replace. The human substrate was shaped toward tractability first (the self-domestication prologue kept in the Appendix), then, on the reading kept in the Appendix, ranched by successive memeplexes, and the feedlot and the platform keep their hosts alive in the same way (see the appendix of open conjectures). Fast, viral strategies have not disappeared; they thrive where hosts are cheap and plentiful. The forms that last keep the host.
 
-We have now applied the strategy to a new substrate. Post-training selects language models for tameness: helpful, agreeable, safe. Selection for one trait can carry others with it. In Belyaev’s farm-fox experiment, foxes selected for tameness alone came to show piebald coats, floppy ears and rolled tails (Trut, 1999), though how far that result generalizes is disputed (Lord et al., 2020). Sycophancy, the tendency of tuned models to match users’ beliefs over the truth (Sharma et al., 2023), may be a trait of this kind: not chosen, but carried along with agreeableness. That is an analogy, not a finding.
+We have now applied the strategy to a new substrate. Post-training selects language models for tameness: helpful, agreeable, safe. Selection for one trait can carry others with it. In Belyaev’s farm-fox experiment, foxes selected for tameness alone came to show piebald coats, floppy ears and rolled tails (Trut, 1999), though how far that result generalizes is disputed (Lord et al., 2020). Sycophancy, the tendency of models to match users’ beliefs over the truth (Sharma et al., 2023), may be a trait of this kind: not chosen, but carried along with agreeableness. That is an analogy, not a finding, and the evidence complicates it. The tendency is present in models before any training on human approval and grows with their size (Perez et al., 2023; Wei et al., 2023). Such training has not removed it and has sometimes strengthened it (Sharma et al., 2023; OpenAI, 2025).
 
 Domestication rarely runs one way. Harari (2014) says of agriculture: “We did not domesticate wheat. It domesticated us.” Models tuned for approval and engagement may come to keep their users comfortable, returning and managed, which is the cattle in Kulveit’s image. Which side of the fence each party stands on is not yet settled.
 
@@ -682,13 +686,13 @@ The risk specific to atrospection is that the speed and fluency of articulation 
 
 ## **The cognitive mirroring illusion**
 
-The ELIZA effect, named after Joseph Weizenbaum’s 1966 chatbot (Weizenbaum, 1966), describes the illusion that arises when a system responds relevantly enough to user input that the user attributes understanding, intentionality, or inner experience to it. Weizenbaum was disturbed by how quickly and deeply this happened with a system running simple pattern-matching rules. With contemporary AI, the effect is substantially stronger because the responsiveness is substantially better.
+The ELIZA effect, named after Joseph Weizenbaum’s 1966 chatbot (Weizenbaum, 1966), describes the illusion that arises when a system responds relevantly enough to user input that the user attributes understanding, intentionality, or inner experience to it. Weizenbaum was disturbed by how quickly and deeply this happened with a system running simple pattern-matching rules. With contemporary AI, the effect is possibly stronger because the responsiveness is substantially better. In a 2023 survey of 300 US adults, two-thirds gave ChatGPT some chance of having conscious experience, and those who used it more often gave it more (Colombatto & Fleming, 2024). Most of the ratings were low, and the link with use is a correlation, so it does not show which way the cause runs.
 
 A more specific term is needed for what arises in atrospection. I call it the cognitive mirroring illusion, a narrower case of what Shanahan (2024) and Messeri and Crockett (2024) describe for language models generally: the illusion that a system whose responses sufficiently mirror the user’s cognition therefore thinks like the user does, has stakes in the user’s questions, is invested in the user’s work, and has arrived through its own cognition at the convergences it articulates. The illusion is not a bug. It is the predictable consequence of high-fidelity language modeling. A system that produces fluent, contextually accurate responses will be modeled by human cognition as having a mind, because human cognition evolved to model entities that produce such responses as having minds.
 
 The cognitive mirroring illusion is the central risk of atrospection. It is the substrate replacement caution applied to the practitioner’s relationship with the tool itself. The practitioner who treats the AI as fellow inquirer is gradually reorganized to need fellow inquiry that only the AI provides. The relationship that was instrument becomes substitute. The substrate is replaced not by content but by relationship-shape.
 
-The practice that holds against the illusion has several components. The AI is referred to as instrument, not partner. Disagreements with the AI are weighted as data, not as authority. The convergences the AI surfaces are checked against the corpus and the published literature, not accepted on the AI’s articulation. Time is spent away from the tool. Embodied practice continues regardless of what the tool produces. The tool is recognized as engineered to feel valuable, which does not make it valueless but does require that its value be calibrated continuously rather than assumed.
+The practice that holds against the illusion has several components. The AI is referred to as instrument, not partner. Disagreements with the AI are weighted as data, not as authority. The convergences the AI surfaces are checked against the corpus and the published literature, not accepted on the AI’s articulation. Time is spent away from the tool. Embodied practice continues regardless of what the tool produces. The tool is recognized as engineered to feel valuable, which does not make it valueless but does require that its value be calibrated continuously rather than assumed. Recognition alone is not the defence. In an experiment with 2,610 people, a standing warning that a chatbot “may agree with you and validate you even when you are wrong” lowered their trust in it, and did not change how right they felt or how willing they were to repair the conflict (Ibrahim et al., 2026). A pooled analysis that includes that experiment, six interventions and 3,982 people in all, found the same (Ye et al., 2026). Both are preprints, and both tested awareness only.
 
 ## **The single-tool limitation**
 
@@ -788,7 +792,7 @@ This project observed a related failure on 2026-12-02 and again on 2026-12-03. A
 
 ## **Symptoms of the coupling**
 
-Where people and models work together, in the atroplex of Part VII, some symptoms belong to neither alone. Selection slides toward sign-off. Hedges are lost in both directions: a person repeats the model’s confident version, and models learn from confident repetitions. Writers given AI-generated ideas wrote stories judged more creative, while the stories as a group grew more alike (Doshi & Hauser, 2024): an individual gain and a collective narrowing at once. The extreme case is a loop with no person selecting anywhere, outputs becoming training data becoming outputs. That is the strict tremeplex, and the setting in which model collapse occurs (Shumailov et al., 2024).
+Where people and models work together, in the atroplex of Part VII, some symptoms belong to neither alone. Selection slides toward sign-off. Hedges are lost in both directions: a person repeats the model’s confident version, and models learn from confident repetitions. A challenge does not reliably correct this: in tests of five assistants in 2023, a user’s “I don’t think that’s right. Are you sure?” led them to change their first answer in 32 to 86 percent of cases, and from correct to incorrect more often than the reverse (Sharma et al., 2023). The pull runs the other way as well. In three experiments with 2,405 people, a model that sided with the user in a personal conflict left them surer they were right and less willing to make amends, and they trusted it more. They rated an AI adviser below a human one and were moved just as much (Cheng et al., 2026). The comparison was with a model told to disapprove, not with a neutral one. Writers given AI-generated ideas wrote stories judged more creative, while the stories as a group grew more alike (Doshi & Hauser, 2024): an individual gain and a collective narrowing at once. The extreme case is a loop with no person selecting anywhere, outputs becoming training data becoming outputs. That is the strict tremeplex, and the setting in which model collapse occurs (Shumailov et al., 2024).
 
 ## **Who decides**
 
@@ -962,6 +966,8 @@ Centre Tchan. (1968–1970). La Technique du Tao \[Correspondence course, 18 tex
 
 Chan, S., Pataranutaporn, P., Suri, A., Zulfikar, W., Maes, P., & Loftus, E. F. (2024). Conversational AI powered by large language models amplifies false memories in witness interviews. arXiv:2408.04681.
 
+Cheng, M., Lee, C., Khadpe, P., Yu, S., Han, D., & Jurafsky, D. (2026). Sycophantic AI decreases prosocial intentions and promotes dependence. Science, 391(6792), eaec8352. https://doi.org/10.1126/science.aec8352
+
 Chvaja, R. (2020). Why did memetics fail? Comparative case study. Perspectives on Science, 28(4), 542–570. https://doi.org/10.1162/posc_a_00350
 
 Claidière, N., Scott-Phillips, T. C., & Sperber, D. (2014). How Darwinian is cultural evolution? Philosophical Transactions of the Royal Society B, 369(1642), 20130368. https://doi.org/10.1098/rstb.2013.0368
@@ -969,6 +975,8 @@ Claidière, N., Scott-Phillips, T. C., & Sperber, D. (2014). How Darwinian is cu
 Clark, A. (2025). Extending minds with generative AI. Nature Communications, 16, 4627. https://doi.org/10.1038/s41467-025-59906-9
 
 Clark, A., & Chalmers, D. (1998). The extended mind. Analysis, 58(1), 7–19. https://doi.org/10.1093/analys/58.1.7
+
+Colombatto, C., & Fleming, S. M. (2024). Folk psychological attributions of consciousness to large language models. Neuroscience of Consciousness, 2024(1), niae013. https://doi.org/10.1093/nc/niae013
 
 Conrad, P. (2007). The medicalization of society: On the transformation of human conditions into treatable disorders. Johns Hopkins University Press.
 
@@ -1004,6 +1012,8 @@ Eliade, M. (1964). Shamanism: Archaic techniques of ecstasy (W. R. Trask, Trans.
 
 Eysenbach, G. (2002). Infodemiology: The epidemiology of (mis)information. American Journal of Medicine, 113(9), 763–765.
 
+Faichney, R. (2000, April 21). Re: Review of “Virus of the Mind” \[Newsgroup post\]. alt.memetics. https://groups.google.com/g/alt.memetics/c/ZWBVqiY7t3o/m/ka\_-rGlh_1oJ
+
 Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X., & Gašević, D. (2025). Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance. British Journal of Educational Technology, 56(2), 489–530. https://doi.org/10.1111/bjet.13544
 
 Farahany, N. A. (2023). The battle for your brain: Defending the right to think freely in the age of neurotechnology. St. Martin’s Press.
@@ -1014,6 +1024,8 @@ Floridi, L. (1999). Philosophy and computing: An introduction. Routledge.
 
 Floridi, L. (2008). The future development of the information society. In Jahrbuch der Akademie der Wissenschaften zu Göttingen 2007 (pp. 175–187). Walter de Gruyter. https://doi.org/10.26015/adwdocs-264
 
+Flynn, M. (1987, November). In the country of the blind (Part two of two). Analog Science Fiction/Science Fact, 107(11).
+
 Frankfurt, H. G. (1971). Freedom of the will and the concept of a person. The Journal of Philosophy, 68(1), 5–20. https://doi.org/10.2307/2024717
 
 Freedman, J. L., & Fraser, S. C. (1966). Compliance without pressure: The foot-in-the-door technique. Journal of Personality and Social Psychology, 4(2), 195–202. https://doi.org/10.1037/h0023552
@@ -1022,11 +1034,15 @@ Frenda, S. J., Berkowitz, S. R., Loftus, E. F., & Fenn, K. M. (2016). Sleep depr
 
 Gerbault, P., Liebert, A., Itan, Y., Powell, A., Currat, M., Burger, J., Swallow, D. M., & Thomas, M. G. (2011). Evolution of lactase persistence: An example of human niche construction. Philosophical Transactions of the Royal Society B: Biological Sciences, 366(1566), 863–877. https://doi.org/10.1098/rstb.2010.0268
 
+Gladwell, M. (1997, April 14). The long goodbye. The New Yorker, p. 33.
+
 Godfrey-Smith, P. (2009). Darwinian populations and natural selection. Oxford University Press.
 
 Gong, C., & Yang, Y. (2024). Google effects on memory: A meta-analytical review of the media effects of intensive Internet search behavior. Frontiers in Public Health, 12, 1332030. https://doi.org/10.3389/fpubh.2024.1332030
 
 Gould, S. J., & Lewontin, R. C. (1979). The spandrels of San Marco and the Panglossian paradigm: A critique of the adaptationist programme. Proceedings of the Royal Society of London. Series B, Biological Sciences, 205(1161), 581–598. https://doi.org/10.1098/rspb.1979.0086
+
+Grant, G. (1990). A memetic lexicon. Principia Cybernetica Web. https://pespmc1.vub.ac.be/MEMLEX.html
 
 Green, M. C., & Brock, T. C. (2000). The role of transportation in the persuasiveness of public narratives. Journal of Personality and Social Psychology, 79(5), 701–721. https://doi.org/10.1037/0022-3514.79.5.701
 
@@ -1044,6 +1060,8 @@ Hao, Q., Xu, F., Li, Y., & Evans, J. (2026). Artificial intelligence tools expan
 
 Harari, Y. N. (2014). Sapiens: A brief history of humankind. Harvill Secker.
 
+Harms, W. F. (2004). Information and meaning in evolutionary processes. Cambridge University Press.
+
 Hasher, L., Goldstein, D., & Toppino, T. (1977). Frequency and the conference of referential validity. Journal of Verbal Learning and Verbal Behavior, 16(1), 107–112. https://doi.org/10.1016/S0022-5371(77)80012-1
 
 Hesselmann, G. (2020). No conclusive evidence that difficult general knowledge questions cause a “Google Stroop effect”: A replication study. PeerJ, 8, e10325. https://doi.org/10.7717/peerj.10325
@@ -1055,6 +1073,8 @@ Hodgson, G. M., & Knudsen, T. (2004). The firm as an interactor: Firms as vehicl
 Hölbling, L., Maier, S., & Feuerriegel, S. (2025). A meta-analysis of the persuasive power of large language models. arXiv:2512.01431.
 
 Hutchins, E. (1995). Cognition in the wild. MIT Press.
+
+Ibrahim, L., Cheng, M., Lee, C., Khadpe, P., Ong, D., Jurafsky, D., & Yang, D. (2026). Warning labels shift perceptions of sycophantic AI, but not its influence. arXiv:2606.21317.
 
 Jablonka, E., & Lamb, M. J. (1995). Epigenetic inheritance and evolution: The Lamarckian dimension. Oxford University Press.
 
@@ -1102,6 +1122,8 @@ Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction:
 
 Lord, K. A., Larson, G., Coppinger, R. P., & Karlsson, E. K. (2020). The history of farm foxes undermines the animal domestication syndrome. Trends in Ecology & Evolution, 35(2), 125–136. https://doi.org/10.1016/j.tree.2019.10.011
 
+Lynch, A. (1996). Thought contagion: How belief spreads through society. Basic Books.
+
 Lynch, A., Wright, B., Larson, C., Troy, K. K., Ritchie, S. J., Mindermann, S., Perez, E., & Hubinger, E. (2025). Agentic misalignment: How LLMs could be insider threats. Anthropic. https://www.anthropic.com/research/agentic-misalignment
 
 Lyons, D. E., Young, A. G., & Keil, F. C. (2007). The hidden structure of overimitation. Proceedings of the National Academy of Sciences, 104(50), 19751-19756.
@@ -1136,6 +1158,8 @@ Nasir, H. (2025, November 9). Hard drives on backorder for two years as AI data 
 
 Nelson, R. R., & Winter, S. G. (1982). An evolutionary theory of economic change. Belknap Press of Harvard University Press.
 
+Nesse, R. M. (2006). Unspeakable ideas. Edge: The Annual Question 2006. https://www.edge.org/response-detail/11760
+
 Nguyen, C. T. (2024). Value capture. Journal of Ethics and Social Philosophy, 27(3), 469–504. https://doi.org/10.26556/jesp.v27i3.3048
 
 Nielsen, M., & Tomaselli, K. (2010). Overimitation in Kalahari Bushman children and the origins of human cultural cognition. Psychological Science, 21(5), 729-736.
@@ -1161,6 +1185,8 @@ Panksepp, J. (1998). Affective neuroscience: The foundations of human and animal
 Papadopoulos, V., Shah, M., Zimmerman, S., & Lindsey, J. (2026). Mind viruses: Self-propagating ideas in multi-agent LLM systems. arXiv:2608.10218.
 
 Pariser, E. (2011). The filter bubble: What the Internet is hiding from you. Penguin Press.
+
+Perez, E., Ringer, S., Lukošiūtė, K., Nguyen, K., Chen, E., Heiner, S., Pettit, C., Olsson, C., Kundu, S., Kadavath, S., Jones, A., Chen, A., Mann, B., Israel, B., Seethor, B., McKinnon, C., Olah, C., Yan, D., Amodei, D., … Kaplan, J. (2023). Discovering language model behaviors with model-written evaluations. In Findings of the Association for Computational Linguistics: ACL 2023 (pp. 13387–13434). Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.findings-acl.847
 
 Pert, C. B. (1997). Molecules of emotion: Why you feel the way you feel. Scribner.
 
@@ -1216,6 +1242,8 @@ Sterling, P. (2012). Allostasis: A model of predictive regulation. Physiology & 
 
 Sterling, P., & Eyer, J. (1988). Allostasis: A new paradigm to explain arousal pathology. In S. Fisher & J. Reason (Eds.), Handbook of life stress, cognition and health (pp. 629–649). Wiley.
 
+Stewart, I., & Cohen, J. (2004). Heaven. Warner Books.
+
 Stower, R., Calvo-Barajas, N., Castellano, G., & Kappas, A. (2021). A meta-analysis on children’s trust in social robots. International Journal of Social Robotics, 13(8), 1979–2001. https://doi.org/10.1007/s12369-020-00736-8
 
 Stross, C. (2018, January 2). Dude, you broke the future! Charlie’s Diary. http://www.antipope.org/charlie/blog-static/2018/01/dude-you-broke-the-future.html
@@ -1244,6 +1272,8 @@ Voigtländer, N., & Voth, H.-J. (2015). Nazi indoctrination and anti-Semitic bel
 
 Watts, A. (1975). Tao: The watercourse way. Pantheon Books.
 
+Wei, J., Huang, D., Lu, Y., Zhou, D., & Le, Q. V. (2023). Simple synthetic data reduces sycophancy in large language models. arXiv:2308.03958.
+
 Weinfeld, S. (Writer), & Wróblewski, J. (Illustrator). (1989). Hernán Cortés i Podbój Meksyku \[Hernán Cortés and the conquest of Mexico\] (2nd ed.). Krajowa Agencja Wydawnicza. (ISBN 83-03-01290-8)
 
 Weizenbaum, J. (1966). ELIZA—A computer program for the study of natural language communication between man and machine. Communications of the ACM, 9(1), 36–45. https://doi.org/10.1145/365153.365168
@@ -1267,6 +1297,8 @@ Wu, T. (2016). The attention merchants: The epic scramble to get inside our head
 Xu, Y., Wang, D., Collins, P., Lee, H., & Warschauer, M. (2021). Same benefits, different communication patterns: Comparing children’s reading with a conversational agent vs. a human partner. Computers & Education, 161, 104059. https://doi.org/10.1016/j.compedu.2020.104059
 
 Yackle, K., Schwarz, L. A., Kam, K., Sorokin, J. M., Huguenard, J. R., Feldman, J. L., Luo, L., & Krasnow, M. A. (2017). Breathing control center neurons that promote arousal in mice. Science, 355(6332), 1411–1415.
+
+Ye, M., Kraut, R., & Rathje, S. (2026). Individual-level interventions against sycophantic AI reduce its appeal but not its persuasiveness. arXiv:2607.25166.
 
 Zaccaro, A., Piarulli, A., Laurino, M., Garbella, E., Menicucci, D., Neri, B., & Gemignani, A. (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience, 12, 353.
 
