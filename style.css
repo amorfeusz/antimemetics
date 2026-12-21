@@ -129,6 +129,8 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; }
   .q.t1 { top: 4rem; animation-delay: -3s; }
   .q.t2 { top: 8rem; animation-delay: -6s; }
   .q.t4 { top: 22rem; animation-delay: -9s; }
+  .q.t5 { top: 18rem; }
+  .q.t6 { top: 27rem; animation-delay: -6s; }
 }
 @keyframes drift {
   0%, 100% { transform: translateY(0); }
@@ -305,9 +307,9 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; }
 @media (min-width: 1240px) {
   .landing-header { --slot: 10.5rem; --gap: 3.5rem; --edge: max(1rem, calc(50% - 44rem)); padding-left: calc(var(--edge) + var(--slot) + var(--gap)); padding-right: calc(var(--edge) + var(--slot) + var(--gap)); }
   .landing-header h1 { font-size: 3.1rem; }
-  .prot { display: block; position: absolute; top: 3rem; width: var(--slot); }
-  .prot.left { left: var(--edge); }
-  .prot.right { right: var(--edge); }
+  .prot { --slot: 10.5rem; display: block; position: absolute; top: .3rem; width: var(--slot); }
+  .prot.left { right: calc(100% + 3.5rem); }
+  .prot.right { left: calc(100% + 3.5rem); }
   .prot .pframe { display: flex; align-items: center; justify-content: center; position: absolute; inset: 0 0 auto 0; height: calc(var(--slot) * 1.25); opacity: 0; visibility: hidden; transition: opacity 1.2s ease, visibility 0s linear 1.2s; }
   .prot .pframe.on { position: relative; opacity: 1; visibility: visible; transition: opacity 1.2s ease; }
   .prot .pframe img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 4px; box-shadow: 0 6px 18px rgba(0,0,0,.12); transform: rotate(-1.2deg); transition: transform .3s ease; }
