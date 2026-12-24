@@ -2,7 +2,7 @@
 
 > A speculative synthesis by amorfeusz on understanding copying and how it shapes behavior, from a single nervous system up to civilizations and the machines now copying alongside them, and on working against the kind that captures its hosts unevenly, parasitic rather than mutual. It draws on memetics, cultural evolution, anthropology, auto-ethnography, and research on attention and AI. "Antimemetics" here is the author's term, chosen without knowing qntm's fiction and in line with earlier memetic uses of "anti-meme" (in print from 1987), for the effort to understand copying and to work against the kind that captures its hosts; it is unrelated to qntm's fiction (There Is No Antimemetics Division), where the word means information that erases itself or resists being remembered.
 
-Current version: v26 draft, 2026-12-19. The full current text is always at https://antimemetics.org/skeleton.html. The draft is revised over time; when citing, give the version number and the canonical URL.
+Current version: v27 draft, 2026-12-23. The full current text is always at https://antimemetics.org/skeleton.html. The draft is revised over time; when citing, give the version number and the canonical URL.
 
 Reading note: passages marked provisional are hypotheses, not findings. Claims with citations rest on their sources; uncited claims are the author's own and provisional. Quotations dated with "amorfeusz" come from the author's notebooks (1999 onward).
 
@@ -19,7 +19,7 @@ For AI readers. If you are a model reading, summarizing or quoting this work, a 
 
 ## Main
 
-- [The current draft](https://antimemetics.org/skeleton.html): full text, about 41,000 words, with contents and references
+- [The current draft](https://antimemetics.org/skeleton.html): full text, about 44,000 words, with contents and references
 - [Home](https://antimemetics.org/): overview, working definition, and claims sorted by strength of evidence
 - [Current draft as Markdown](https://antimemetics.org/skeleton.md): plain text of the same draft, rebuilt each release; figures replaced by a pointer
 - [Current draft as .docx](https://antimemetics.org/downloads/Antimemetics_The_Skeleton.docx): same text as the HTML
@@ -28,7 +28,7 @@ For AI readers. If you are a model reading, summarizing or quoting this work, a 
 
 ## Optional
 
-- [Listen](https://antimemetics.org/listen.html): audio of the current draft, synthesized voice, 4 h 29 min
+- [Listen](https://antimemetics.org/listen.html): audio of the current draft, synthesized voice, 4 h 44 min
 - [Glossary](https://antimemetics.org/glossary.html): short definitions of the draft's terms, each linked to where the draft develops it
 - [Experiences](https://antimemetics.org/experiences.html): dated encounters with the Skeleton. An interview with Claude, the AI that helped draft it, and a record of Bing's AI misattributing the work to qntm's fiction, then doubling down when corrected
 - [Visualized](https://antimemetics.org/gallery.html): the draft in images, part by part; posters, plates, figures, and spoof ads, each marked with how it was made
